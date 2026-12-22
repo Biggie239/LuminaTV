@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- B-747 PR 3: Der einzige Grund, warum diese Erweiterung ueberhaupt Berechtigungen
+	     braucht. Ohne den geteilten Bereich sieht sie die Buehnen-Datei der App nicht — zwei
+	     getrennte Prozesse teilen nur, was ausdruecklich freigegeben ist.
+
+	     BEWUSST NUR DAS: Kein iCloud, kein Push, keine Keychain-Gruppe. Die Erweiterung liest
+	     eine Datei und sonst nichts; jede weitere Berechtigung waere Angriffsflaeche ohne
+	     Gegenwert (Plan §2, Invariante I1).
+
+	     Gate B (2026-08-31): Bundle-ID de.lokalwerk.iptv.ios.topshelf (96CAMF89DY) mit der
+	     Faehigkeit APP_GROUPS registriert und die Gruppe group.de.lokalwerk.iptv (V72LYF54B4)
+	     zugewiesen. -->
+	<key>com.apple.security.application-groups</key>
+	<array>
+		<string>group.de.lokalwerk.iptv</string>
+	</array>
+</dict>
+</plist>

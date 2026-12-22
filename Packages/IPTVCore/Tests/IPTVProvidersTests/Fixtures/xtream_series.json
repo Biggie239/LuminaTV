@@ -1,0 +1,18 @@
+[
+  {
+    "num": 1,
+    "name": "Northern Lights",
+    "series_id": 9001,
+    "cover": "https://example.com/northern-lights.png",
+    "category_id": "20",
+    "plot": "Eine Familie zieht in den hohen Norden und muss sich neu erfinden."
+  },
+  {
+    "num": 2,
+    "name": "Coastal Detectives",
+    "series_id": "9002",
+    "cover": "",
+    "category_id": "21",
+    "plot": "Zwei Ermittler klären Fälle entlang der Küste."
+  }
+]

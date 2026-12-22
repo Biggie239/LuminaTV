@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- B-793 (2026-09-06): Welche App-Attest-Umgebung dieser Build benutzt. **Ohne diesen
+         Eintrag richtet sich Apple nach der Signierung** — ein aus Xcode gebauter Build landet
+         dann in `development`, und der Schluessel-Dienst
+         (`APPATTEST_ENV=production`) weist ihn mit 401 ab. Folge war,
+         dass auf jedem Entwickler-Geraet Buehne, Trend-Reihen, Poster und Detailseiten-Infos
+         fehlten, waehrend TestFlight-Builds einwandfrei liefen. Fuer den App Store ist
+         `production` ohnehin der Zielzustand; der Eintrag aendert dort nichts und macht nur den
+         Entwickler-Build gleichwertig. -->
+    <key>com.apple.developer.devicecheck.appattest-environment</key>
+    <string>production</string>
+    <!-- App Store Connect wies den tvOS-Upload am 2026-08-28 zurueck: „Missing Entitlement …
+         'aps-environment' … required by tvOS apps that contain the 'com.apple.developer.icloud-services'
+         entitlement." Auf tvOS ist die Push-Berechtigung fuer CloudKit nicht optional.
+         Sie fehlte hier nie folgenlos: `NSPersistentCloudKitContainer` (siehe
+         `ModelContainerFactory`) meldet Aenderungen anderer Geraete ueber stille Pushes an; ohne
+         diese Berechtigung kam auf dem Apple TV keine einzige davon an, obwohl die Info.plist den
+         Hintergrundmodus `remote-notification` bereits deklariert.
+         Der Wert bleibt `development`: Xcode ersetzt ihn beim Export fuer den App Store durch
+         `production`. Voraussetzung ist, dass die App-ID die Faehigkeit „Push Notifications" traegt.
+         Seit 2026-08-30 teilt sich das tvOS-Target die Bundle-ID `de.lokalwerk.iptv.ios` mit der
+         iOS-App, damit beide Fassungen unter EINEM App-Store-Eintrag laufen (Universal Purchase).
+         Die Keychain-Zugriffsgruppe unten zieht deshalb mit — sie leitet sich aus der Bundle-ID ab. -->
+    <key>aps-environment</key>
+    <string>development</string>
+    <key>com.apple.developer.icloud-container-identifiers</key>
+    <array>
+        <string>iCloud.de.lokalwerk.iptv</string>
+    </array>
+    <key>com.apple.developer.icloud-services</key>
+    <array>
+        <string>CloudKit</string>
+    </array>
+    <!-- B-747 Gate A (2026-08-31): Geteilter Bereich zwischen App und der spaeteren
+         Top-Shelf-Erweiterung. Zwei getrennte Prozesse sehen die Dateien des jeweils anderen
+         sonst nicht; die App legt hier die Buehnen-Datei ab, die Erweiterung liest sie.
+         BEWUSST NUR AUF tvOS: Die iOS-App braucht den Bereich nicht (Plan §4, kleinster
+         Eingriff). Die FAEHIGKEIT haengt dagegen an der seit #423 geteilten App-ID
+         `de.lokalwerk.iptv.ios` und wurde dort eingetragen — sie betrifft die
+         Provisionierung beider Plattformen, weshalb nach dem Eintrag beide Archive
+         probeweise durchliefen (Lehre vom 2026-08-28). -->
+    <key>com.apple.security.application-groups</key>
+    <array>
+        <string>group.de.lokalwerk.iptv</string>
+    </array>
+    <key>keychain-access-groups</key>
+    <array>
+        <string>$(AppIdentifierPrefix)de.lokalwerk.iptv.ios</string>
+    </array>
+</dict>
+</plist>

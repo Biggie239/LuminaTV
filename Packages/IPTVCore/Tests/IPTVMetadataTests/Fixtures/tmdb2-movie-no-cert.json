@@ -1,0 +1,20 @@
+{
+  "id": 605,
+  "title": "The Matrix Revolutions",
+  "overview": "Der finale Kampf um Zion.",
+  "poster_path": "/revolutions-poster.jpg",
+  "backdrop_path": "/revolutions-backdrop.jpg",
+  "release_date": "2003-11-05",
+  "genres": [
+    { "id": 28, "name": "Action" }
+  ],
+  "vote_average": 6.7,
+  "runtime": 0,
+  "credits": {
+    "cast": [],
+    "crew": []
+  },
+  "release_dates": {
+    "results": []
+  }
+}

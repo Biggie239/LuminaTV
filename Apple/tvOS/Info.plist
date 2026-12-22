@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>LuminaTV</string>
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>de</string>
+		<string>en</string>
+	</array>
+    <!-- B-520 (Gerätetest 2026-07-17): tvOS-Parität zur iOS-Info.plist. IPTV-Provider (Xtream/M3U)
+         laufen fast immer über einfaches HTTP; ohne diese ATS-Ausnahme blockiert tvOS jede
+         HTTP-Verbindung und JEDER solche Import scheitert mit „Verbindung zur Quelle
+         fehlgeschlagen" — unabhängig davon, ob die Zugangsdaten per QR-Kopplung übertragen oder
+         von Hand eingegeben wurden. iOS erlaubt dies bereits (Produktentscheidung), tvOS zog nur
+         nach.
+         B-767: NSAllowsArbitraryLoads bleibt aus demselben Grund true. Für zwei Hosts gilt trotzdem
+         die ATS-Standardhärte (NSExceptionAllowsInsecureHTTPLoads bleibt false, das erzwingt HTTPS
+         unabhängig von der Arbitrary-Loads-Ausnahme): den eigenen Key-Vending-Worker und
+         image.tmdb.org. Letzterer ist seit B-902 (2.0) wieder Bildhost der TMDB-Anbindung
+         (die Metadaten-Abfragen gehen an api.themoviedb.org, im Code als https-URL fest verdrahtet);
+         außerdem legen Anbieter-Panels ihre Cover-Adressen dort ab: Ohne den Eintrag liefe ein
+         http://-Cover dieses Hosts im Klartext. -->
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsArbitraryLoads</key>
+        <true/>
+        <key>NSExceptionDomains</key>
+        <dict>
+            <key>image.tmdb.org</key>
+            <dict>
+                <key>NSExceptionAllowsInsecureHTTPLoads</key>
+                <false/>
+                <key>NSIncludesSubdomains</key>
+                <true/>
+            </dict>
+            <key>luminatv-key.buildingvibes.de</key>
+            <dict>
+                <key>NSExceptionAllowsInsecureHTTPLoads</key>
+                <false/>
+                <key>NSIncludesSubdomains</key>
+                <true/>
+            </dict>
+        </dict>
+    </dict>
+    <!-- B-952: System-Startbild auf den adaptiven Leinwand-Boden setzen (#F6F4F0 hell / #15120F dunkel),
+         damit vor dem Splash kein reinweißer System-Blitz erscheint. -->
+    <key>UILaunchScreen</key>
+    <dict>
+        <key>UIColorName</key>
+        <string>LaunchScreenBackground</string>
+    </dict>
+    <key>UIBackgroundModes</key>
+    <array>
+        <string>remote-notification</string>
+    </array>
+    <!-- B-520: defensiv, nicht zwingend erforderlich — der `NWListener`/Advertiser auf tvOS
+         braucht laut Apple selbst keine Local-Network-Berechtigung (nur der iOS-`NWBrowser` in
+         Task 8 braucht sie zwingend). Trotzdem hier ergänzt, falls eine künftige tvOS-Version
+         das ändert oder ein Bonjour-Browse auf dieser Plattform hinzukommt. -->
+    <key>NSLocalNetworkUsageDescription</key>
+    <string>LuminaTV sucht im lokalen Netzwerk nach deinen anderen Geräten — für die QR-Kopplung mit dem iPhone und damit sich deine Geräte bei Wiedergabe und Downloads nicht gegenseitig stören.</string>
+    <key>NSBonjourServices</key>
+    <array>
+        <string>_luminatvpair._tcp</string>
+        <string>_luminatvsync._tcp</string>
+    </array>
+    <!-- B-747 PR 1: Deep Link von der Top-Shelf-Bühne zur Detailseite. Bewusst NUR auf tvOS
+         registriert (Plan §3) — iOS bekommt kein Schema, kleinere Angriffsfläche. Der Link
+         trägt ausschliesslich lokale Kennungen; Parse und Validierung leben in
+         `IPTVTopShelf.TopShelfDeepLink`, die Auflösung geht nur gegen den lokalen Katalog. -->
+    <key>CFBundleURLTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleURLName</key>
+            <string>de.lokalwerk.iptv.ios.topshelf-link</string>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <string>luminatv</string>
+            </array>
+        </dict>
+    </array>
+    <!-- Export-Compliance: ausschliesslich ausgenommene Verschluesselung - Apples CryptoKit
+         (X25519/HKDF/ChaChaPoly/HMAC) fuer die QR-Kopplung und die quelloffene libgcrypt aus
+         MobileVLCKit fuer verschluesselte Streams. -->
+    <key>ITSAppUsesNonExemptEncryption</key>
+    <false/>
+</dict>
+</plist>

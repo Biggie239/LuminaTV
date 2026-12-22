@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- B-793 (2026-09-06): Welche App-Attest-Umgebung dieser Build benutzt. **Ohne diesen
+         Eintrag richtet sich Apple nach der Signierung** — ein aus Xcode gebauter Build landet
+         dann in `development`, und der Schluessel-Dienst
+         (`APPATTEST_ENV=production`) weist ihn mit 401 ab. Folge war,
+         dass auf jedem Entwickler-Geraet Buehne, Trend-Reihen, Poster und Detailseiten-Infos
+         fehlten, waehrend TestFlight-Builds einwandfrei liefen. Fuer den App Store ist
+         `production` ohnehin der Zielzustand; der Eintrag aendert dort nichts und macht nur den
+         Entwickler-Build gleichwertig. -->
+    <key>com.apple.developer.devicecheck.appattest-environment</key>
+    <string>production</string>
+    <!-- Dieselbe Luecke wie auf tvOS (siehe `IPTVPlayer-tvOS.entitlements`), hier nur ohne
+         Upload-Fehler: App Store Connect erzwingt die Push-Berechtigung ausdruecklich nur fuer
+         tvOS. Folgenlos war das Fehlen trotzdem nie — `NSPersistentCloudKitContainer` meldet
+         Aenderungen anderer Geraete ueber stille Pushes, und die Info.plist deklariert dafuer
+         bereits den Hintergrundmodus `remote-notification`. Ohne diese Berechtigung kam keine
+         einzige davon an; abgeglichen wurde nur beim Start bzw. im Vordergrund.
+         Zum Wert `development` siehe die Begruendung im tvOS-Entitlement. -->
+    <key>aps-environment</key>
+    <string>development</string>
+    <key>com.apple.developer.icloud-container-identifiers</key>
+    <array>
+        <string>iCloud.de.lokalwerk.iptv</string>
+    </array>
+    <key>com.apple.developer.icloud-services</key>
+    <array>
+        <string>CloudKit</string>
+    </array>
+    <!-- B-850: Enhanced Security. Die Speicher-Markierung läuft im weichen Modus: Ein Fund erzeugt
+         einen Bericht statt eines Absturzes, solange fremder VLC-Code damit nicht erprobt ist. -->
+    <key>com.apple.security.hardened-process</key>
+    <true/>
+    <key>com.apple.security.hardened-process.enhanced-security-version-string</key>
+    <string>2</string>
+    <key>com.apple.security.hardened-process.hardened-heap</key>
+    <true/>
+    <key>com.apple.security.hardened-process.dyld-ro</key>
+    <true/>
+    <key>com.apple.security.hardened-process.platform-restrictions-string</key>
+    <string>2</string>
+    <key>com.apple.security.hardened-process.checked-allocations</key>
+    <true/>
+    <key>com.apple.security.hardened-process.checked-allocations.soft-mode</key>
+    <true/>
+    <key>keychain-access-groups</key>
+    <array>
+        <string>$(AppIdentifierPrefix)de.lokalwerk.iptv.ios</string>
+    </array>
+</dict>
+</plist>

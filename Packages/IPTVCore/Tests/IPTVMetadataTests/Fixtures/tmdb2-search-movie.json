@@ -1,0 +1,24 @@
+{
+  "page": 1,
+  "results": [
+    {
+      "id": 603,
+      "title": "The Matrix",
+      "overview": "Ein Hacker entdeckt, dass die Realität eine Simulation ist.",
+      "poster_path": "/matrix-poster.jpg",
+      "backdrop_path": "/matrix-backdrop.jpg",
+      "release_date": "1999-03-30",
+      "vote_average": 8.192
+    },
+    {
+      "id": 999999,
+      "title": "The Matrix Reloaded",
+      "overview": "Neo kämpft weiter.",
+      "poster_path": "/matrix2-poster.jpg",
+      "backdrop_path": "/matrix2-backdrop.jpg",
+      "release_date": "2003-05-15",
+      "vote_average": 7.2
+    }
+  ],
+  "total_results": 2
+}

@@ -1,0 +1,2 @@
+This tree is the public source release of LuminaTV. Recorded TMDB responses are not part of it, so
+the tests that need them are skipped, and third-party logos are replaced by a neutral placeholder.

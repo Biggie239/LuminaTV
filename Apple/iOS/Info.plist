@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>de</string>
+		<string>en</string>
+	</array>
+	<!-- B-767: NSAllowsArbitraryLoads bleibt true, weil Nutzer eigene IPTV-Anbieter mit
+	     Klartext-HTTP mitbringen (Player-only-Prinzip, siehe B-520). Für zwei Hosts gilt trotzdem die
+	     ATS-Standardhärte (NSExceptionAllowsInsecureHTTPLoads bleibt false, das erzwingt HTTPS
+	     unabhängig von der Arbitrary-Loads-Ausnahme): den eigenen Key-Vending-Worker und
+	     image.tmdb.org. Letzterer ist seit B-902 (2.0) wieder Bildhost der TMDB-Anbindung
+	     (die Metadaten-Abfragen gehen an api.themoviedb.org, im Code als https-URL fest verdrahtet);
+	     außerdem legen Anbieter-Panels ihre Cover-Adressen dort ab: Ohne den Eintrag liefe ein
+	     http://-Cover dieses Hosts im Klartext. -->
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsArbitraryLoads</key>
+		<true/>
+		<key>NSExceptionDomains</key>
+		<dict>
+			<key>image.tmdb.org</key>
+			<dict>
+				<key>NSExceptionAllowsInsecureHTTPLoads</key>
+				<false/>
+				<key>NSIncludesSubdomains</key>
+				<true/>
+			</dict>
+			<key>luminatv-key.buildingvibes.de</key>
+			<dict>
+				<key>NSExceptionAllowsInsecureHTTPLoads</key>
+				<false/>
+				<key>NSIncludesSubdomains</key>
+				<true/>
+			</dict>
+		</dict>
+	</dict>
+	<!-- B-894 (ADR 0011): Hintergrund-Import per BGContinuedProcessingTask. Platzhalter-Schreibweise,
+	     jede Anmeldung haengt eine frische UUID an (ImportBackgroundRuntime). -->
+	<key>BGTaskSchedulerPermittedIdentifiers</key>
+	<array>
+		<string>de.lokalwerk.iptv.ios.import.*</string>
+		<!-- B-905 PR 9: Systemauftrag fuer "Jetzt synchronisieren" (EPGSyncBackgroundRuntime), ebenfalls je Anmeldung
+		     eine frische UUID. -->
+		<string>de.lokalwerk.iptv.ios.epgsync.*</string>
+	</array>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>remote-notification</string>
+		<string>audio</string>
+	</array>
+	<!-- B-952: System-Startbild auf den adaptiven Leinwand-Boden setzen (#F6F4F0 hell / #15120F dunkel),
+	     damit vor dem Splash kein reinweißer System-Blitz erscheint. -->
+	<key>UILaunchScreen</key>
+	<dict>
+		<key>UIColorName</key>
+		<string>LaunchScreenBackground</string>
+	</dict>
+	<!-- Listen bleiben hier. Kamera- und Lokalnetz-Text stehen in project.yml
+	     (INFOPLIST_KEY), weil eine Regenerierung sie hier nicht überlebt. -->
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_luminatvpair._tcp</string>
+		<string>_luminatvsync._tcp</string>
+	</array>
+    <!-- Export-Compliance: ausschliesslich ausgenommene Verschluesselung - Apples CryptoKit
+         (X25519/HKDF/ChaChaPoly/HMAC) fuer die QR-Kopplung und die quelloffene libgcrypt aus
+         MobileVLCKit fuer verschluesselte Streams. -->
+    <key>ITSAppUsesNonExemptEncryption</key>
+    <false/>
+</dict>
+</plist>

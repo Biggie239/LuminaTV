@@ -1,0 +1,3 @@
+"NSCameraUsageDescription" = "LuminaTV nutzt die Kamera, um den QR-Code deiner Apple TV zu scannen und Zugangsdaten zu übertragen.";
+"NSLocalNetworkUsageDescription" = "LuminaTV sucht im lokalen Netzwerk nach deinen anderen Geräten — für die QR-Kopplung mit Apple TV und damit sich deine Geräte bei Wiedergabe und Downloads nicht gegenseitig stören.";
+"NSFaceIDUsageDescription" = "LuminaTV nutzt Face ID, damit du den Jugendschutz ohne PIN entsperren und eine vergessene Jugendschutz-PIN zurücksetzen kannst.";

@@ -1,0 +1,186 @@
+{
+  "id": 603,
+  "title": "The Matrix",
+  "overview": "Basistext in der Abrufsprache.",
+  "poster_path": "/matrix-poster.jpg",
+  "backdrop_path": "/matrix-backdrop.jpg",
+  "release_date": "1999-03-30",
+  "genres": [
+    {
+      "id": 28,
+      "name": "Action"
+    },
+    {
+      "id": 878,
+      "name": "Science Fiction"
+    }
+  ],
+  "vote_average": 8.2,
+  "runtime": 136,
+  "credits": {
+    "cast": [
+      {
+        "name": "Cast 1",
+        "character": "Neo",
+        "profile_path": "/neo.jpg"
+      },
+      {
+        "name": "Cast 2",
+        "character": "Trinity",
+        "profile_path": null
+      },
+      {
+        "name": "Cast 3",
+        "character": "",
+        "profile_path": "/c3.jpg"
+      },
+      {
+        "name": "Cast 4",
+        "character": "Agent Smith",
+        "profile_path": "/c4.jpg"
+      },
+      {
+        "name": "Cast 5",
+        "character": "Cypher",
+        "profile_path": "/c5.jpg"
+      },
+      {
+        "name": "Cast 6",
+        "character": "Tank",
+        "profile_path": "/c6.jpg"
+      },
+      {
+        "name": "Cast 7",
+        "character": "Dozer",
+        "profile_path": "/c7.jpg"
+      },
+      {
+        "name": "Cast 8",
+        "character": "Mouse",
+        "profile_path": "/c8.jpg"
+      },
+      {
+        "name": "Cast 9",
+        "character": "Switch",
+        "profile_path": "/c9.jpg"
+      },
+      {
+        "name": "Cast 10",
+        "character": "Apoc",
+        "profile_path": "/c10.jpg"
+      },
+      {
+        "name": "Cast 11",
+        "character": "Oracle",
+        "profile_path": "/c11.jpg"
+      },
+      {
+        "name": "Cast 12",
+        "character": "Rhineheart",
+        "profile_path": "/c12.jpg"
+      },
+      {
+        "name": "Cast 13",
+        "character": "Choi",
+        "profile_path": "/c13.jpg"
+      }
+    ],
+    "crew": [
+      {
+        "name": "Lana Wachowski",
+        "job": "Director"
+      },
+      {
+        "name": "Lilly Wachowski",
+        "job": "Director"
+      },
+      {
+        "name": "Writer A",
+        "job": "Writer"
+      },
+      {
+        "name": "Screen B",
+        "job": "Screenplay"
+      },
+      {
+        "name": "Writer A",
+        "job": "Screenplay"
+      },
+      {
+        "name": "Cam Person",
+        "job": "Director of Photography"
+      }
+    ]
+  },
+  "release_dates": {
+    "results": [
+      {
+        "iso_3166_1": "US",
+        "release_dates": [
+          {
+            "certification": "R"
+          }
+        ]
+      },
+      {
+        "iso_3166_1": "DE",
+        "release_dates": [
+          {
+            "certification": ""
+          },
+          {
+            "certification": "16"
+          }
+        ]
+      }
+    ]
+  },
+  "imdb_id": "tt0133093",
+  "vote_count": 25000,
+  "external_ids": {
+    "imdb_id": "tt0133093",
+    "wikidata_id": "Q83495",
+    "facebook_id": null
+  },
+  "translations": {
+    "id": 603,
+    "translations": [
+      {
+        "iso_3166_1": "US",
+        "iso_639_1": "en",
+        "name": "English",
+        "english_name": "English",
+        "data": {
+          "title": "The Matrix",
+          "overview": "A hacker learns that reality is a simulation.",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "DE",
+        "iso_639_1": "de",
+        "name": "Deutsch",
+        "english_name": "German",
+        "data": {
+          "title": "Matrix",
+          "overview": "Ein Hacker erfährt, dass die Realität eine Simulation ist.",
+          "homepage": "",
+          "tagline": ""
+        }
+      },
+      {
+        "iso_3166_1": "FR",
+        "iso_639_1": "fr",
+        "name": "Français",
+        "english_name": "French",
+        "data": {
+          "title": "Matrix",
+          "overview": "Un pirate découvre la vérité.",
+          "homepage": "",
+          "tagline": ""
+        }
+      }
+    ]
+  }
+}

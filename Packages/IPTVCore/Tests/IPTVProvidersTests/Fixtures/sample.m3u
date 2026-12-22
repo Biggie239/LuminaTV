@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="bbc1.uk" tvg-logo="https://example.com/bbc.png" group-title="UK",BBC One
+http://provider.example/live/user/pass/101.ts
+#EXTINF:-1 tvg-id="cnn.int" tvg-name="CNN" group-title="News",CNN International
+http://provider.example/live/user/pass/202.m3u8
+#EXTINF:-1 tvg-id="sport1.de" group-title="Sports",Sky Sport 1
+http://provider.example/live/user/pass/303.ts

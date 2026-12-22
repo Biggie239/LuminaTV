@@ -1,0 +1,38 @@
+{
+  "seasons": [
+    {
+      "air_date": "2024-01-10",
+      "season_number": 1,
+      "name": "Season 1",
+      "overview": "Der Anfang der Geschichte.",
+      "cover": "https://example.com/northern-lights-s1.png"
+    }
+  ],
+  "info": {
+    "name": "Northern Lights",
+    "cover": "https://example.com/northern-lights.png",
+    "plot": "Eine Familie zieht in den hohen Norden und muss sich neu erfinden.",
+    "cast": "Anna Karlsen, Erik Voss",
+    "genre": "Drama",
+    "category_id": "20",
+    "tmdb": 654321
+  },
+  "episodes": {
+    "1": [
+      {
+        "id": "70001",
+        "episode_num": 1,
+        "title": "Ankunft",
+        "container_extension": "mp4",
+        "season": 1
+      },
+      {
+        "id": "70002",
+        "episode_num": "2",
+        "title": "Erste Nacht",
+        "container_extension": "mp4",
+        "season": 1
+      }
+    ]
+  }
+}

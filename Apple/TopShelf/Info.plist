@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>LuminaTV</string>
+	<!-- Apple wies Build 6 am 2026-08-31 mit Fehler 90502 zurueck: Ein Binaerteil mit
+	     64-Bit-Schicht braucht diesen Schluessel ausdruecklich. Die APP bekommt ihn von
+	     Xcode automatisch (GENERATE_INFOPLIST_FILE), eine App-Extension NICHT — und die
+	     Pruefung laeuft je Binaerteil, nicht je Bundle. -->
+	<key>UIRequiredDeviceCapabilities</key>
+	<array>
+		<string>arm64</string>
+	</array>
+	<key>NSExtension</key>
+	<dict>
+		<key>NSExtensionPointIdentifier</key>
+		<string>com.apple.tv-top-shelf</string>
+		<key>NSExtensionPrincipalClass</key>
+		<string>$(PRODUCT_MODULE_NAME).TopShelfContentProvider</string>
+	</dict>
+</dict>
+</plist>

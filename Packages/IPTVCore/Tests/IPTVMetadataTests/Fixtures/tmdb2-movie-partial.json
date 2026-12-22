@@ -1,0 +1,13 @@
+{
+  "id": 603,
+  "title": "The Matrix",
+  "overview": "Ein Hacker entdeckt, dass die Realität eine Simulation ist.",
+  "poster_path": "/matrix-poster.jpg",
+  "backdrop_path": "/matrix-backdrop.jpg",
+  "release_date": "1999-03-30",
+  "genres": [
+    { "id": 28, "name": "Action" },
+    { "id": 878, "name": "Science Fiction" }
+  ],
+  "vote_average": 8.192
+}

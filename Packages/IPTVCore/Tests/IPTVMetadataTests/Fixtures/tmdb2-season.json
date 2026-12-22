@@ -1,0 +1,43 @@
+{
+  "_id": "5256",
+  "air_date": "2008-01-20",
+  "season_number": 1,
+  "name": "Staffel 1",
+  "episodes": [
+    {
+      "air_date": "2008-01-20",
+      "episode_number": 1,
+      "id": 62085,
+      "name": "Pilot",
+      "overview": "Walter White erhält eine Diagnose.",
+      "season_number": 1,
+      "still_path": "/ep1-still.jpg",
+      "vote_average": 8.1
+    },
+    {
+      "air_date": "2008-01-27",
+      "episode_number": 2,
+      "id": 62086,
+      "name": "Katzensack",
+      "overview": "",
+      "season_number": 1,
+      "still_path": null
+    },
+    {
+      "air_date": "2008-02-10",
+      "name": "Ohne Nummer",
+      "overview": "Kein Platz zuzuordnen.",
+      "season_number": 1,
+      "still_path": "/x.jpg"
+    },
+    {
+      "air_date": "2008-02-17",
+      "episode_number": 3,
+      "id": 62087,
+      "name": "...und der Beutel",
+      "overview": "Nachwehen.",
+      "season_number": 1,
+      "still_path": "https://evil.example/s.jpg"
+    }
+  ]
+}

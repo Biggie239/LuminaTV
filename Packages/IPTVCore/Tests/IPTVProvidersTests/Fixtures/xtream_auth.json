@@ -1,0 +1,16 @@
+{
+  "user_info": {
+    "username": "demo_user",
+    "auth": 1,
+    "status": "Active",
+    "exp_date": "1893456000",
+    "is_trial": "0"
+  },
+  "server_info": {
+    "url": "provider.example",
+    "port": "8080",
+    "https_port": "8443",
+    "server_protocol": "http",
+    "timezone": "Europe/Berlin"
+  }
+}

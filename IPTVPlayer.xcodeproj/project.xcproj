@@ -1,0 +1,3379 @@
+{
+  "default-configuration": "Debug",
+  "configurations": [
+    "Debug",
+    "Release",
+  ],
+  "localizations": {
+    "development": "en",
+    "supported": [
+      "Base",
+      "de",
+    ],
+  },
+  "packages": [
+    {
+      "kind": "remote",
+      "repository": "https://github.com/videolan/vlckit",
+      "version": {
+        "version": "4.0.0-a26",
+      },
+    }, {
+      "kind": "local",
+      "path": "Packages/IPTVCore",
+    },
+  ],
+  "files": [
+    {
+      "kind": "group",
+      "path": "Apple",
+      "children": [
+        {
+          "kind": "group",
+          "path": "HostedTests",
+          "children": [
+            { "path": "AppResetStateStoreSemanticsHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "AppResetStoreUnavailableHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "AppResetUIHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "AppRouterSectionClampHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "AutoRefreshOfferHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "CardArtworkHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "CardFaceHoldsHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "CatalogCategoryListMeasureHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "CatalogFavoriteCountHostedSupport.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "CatalogFavoriteCountHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "CatalogFavoriteCountOrderHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "CatalogHeroHeaderHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "CatalogHeroLockKeysHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "CatalogHeroPrewarmHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "CatalogHeroStoreContentHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "CatalogHeroStoreHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "CatalogHeroStoreInvalidationHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "CatalogHeroStorePersistenceHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "CatalogHeroStoreReconcileHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "CatalogHeroStoreRenewHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "CatalogHeroStoreTMDBHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "CatalogHeroStoreVerifiedHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "CatalogHeroTaskIDHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "CatalogHeroTitleListHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "CatalogJumpIndexLoaderHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "CatalogPosterGridLayoutHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "ChannelGroupLiveZapHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "ChannelGroupTitleHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "ChannelRowStabilityHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "CloudKitAccountStatusTextHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "ContentLockOrderHostedSupport.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "ContentLockOrderHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "ContentOverviewHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "ContentOverviewStoreHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "ContentOverviewSurfaceHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "CountedTextLocalizationHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "CredentialPairingSendPageHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "DetailActionLabelHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "DetailEnrichmentFlowHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "DetailHeadRevealHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "DetailRatingComposerHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "DetailRatingsLoadingHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "DetailRatingsMeasureHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "DetailReusedViewHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "DetailSceneHaloHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "DetailStageMeasureHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "DetailStagePosterFitHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "DetailVersionBarHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "DetailVersionBarSupport.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "DetailVersionGateGenerationHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "DetailVersionHostedSupport.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "DetailVersionPureHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "DetailVersionScreenHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "DetailVersionStaleMenuHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "DialogButtonLayoutHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "DirectoryVersionPureHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "DownloadPromptOrderHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "DownloadRetryUIHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "DownloadServiceResetGateHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "DownloadsScreenHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "EPGAddressKeychainHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "EPGFormSessionHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "EPGGridMeasureHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "EPGGridPositionStabilityHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "EPGGridStickyHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "EPGGridViewStoreHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "EPGSourceFormsHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "EPGSourcesHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "EPGSourceTVFormsHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "EPGSourceTVRulesHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "EPGSourceWriteHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "EPGStandGridHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "EPGStandListHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "EPGStandSignalHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "EpisodeImageHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "EpisodeSegmentSourceSyncHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "EpisodeSegmentsWiringHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "EpisodeSegmentsWiringTestSupport.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "EpisodeStandPartsHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "FavoriteStageHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "FavoriteStageSeriesHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "FavoritesTitleGoneHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "FavoritesTitleListHostedSupport.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "FavoritesTitleListHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "FavoritesTitleRemoveHostedSupport.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "FavoritesTitleRemoveHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "FavoritesTitleSettleHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "GridMenuValueHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "GridTitleFavoritesHostedSupport.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "GridTitleFavoritesHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "GridTitleFavoritesMenuHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "GridTitleFavoritesValueHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "GroupedEntryDurchstichHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "GroupedEntryHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "GroupedEntryListTapHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "GroupedEntryTrendStoreHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "GroupedEntryTriggerHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "HeaderRecordingServer.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "HeroStageFavoritesHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "HeroStageFieldsHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "HeroStageOneWorkHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "HomeBuildCurrentHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "HomeCardHoldsHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "HomeContinueEmissionHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "HomeContinueEpisodeLockHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "HomeContinueSeriesHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "HomeContinueSeriesPageHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "HomeContinueTitlesHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "HomeContinueTitlesPageHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "HomeDiscoverLockHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "HomeFavoriteGoneFoldHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "HomeFavoriteGoneHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "HomeFavoriteOverviewHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "HomeFavoriteTitlesHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "HomeLockEpochHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "HomePosterStartHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "HomeRailPreheatPlanHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "HomeShortTitlesHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "HomeStagePreloadHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "HomeTitleListHostedSupport.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "HomeTitleListHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "HostedWindowTeardown.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "ImportReservationHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "ImportRunObserverHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "KeychainCredentialStoreHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "KeychainMigrationHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "LaunchScreenBackgroundHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "LegalNoticesHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "LinkTransportConnectHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "LocalPresenceControllerHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "M3UStandChoiceHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "M3UStandHostedSupport.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "M3UStandHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "M3UStandMarkHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "M3UStandPinHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "M3UStandReviewHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "M3UStandRunsHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "M3UStandSeasonCarryHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "M3UVersionClassHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "M3UVersionCoverHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "M3UVersionHostedSupport.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "M3UVersionScreenHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "MDBListKeychainResetHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "MDBListKeyTransferHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "MDBListSettingsPresentationHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "MovieDetailVisibleOutputHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "MovieProgressHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "MovieTapHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "MovieTapReleaseHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "MovieTapSupport.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "MovieTapTicketHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "NavigationBarMinimizationHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "NetworkLinkChannelHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "NowNextViewStoreSuspendHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "OnboardingLayoutHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "OtherVersionFilmHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "OtherVersionIdentityHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "OtherVersionM3UHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "PhoneImportProgressLayoutHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "OtherVersionRoutingHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "OtherVersionSeriesHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "PageTitleMeasureHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "PairingAddressValidationHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "PairingSecretValidationHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "ParentalContentGateHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "ParentalControlKeychainHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "ParentalControlKeychainWriteHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "ParentalControlSurfacesHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "ParentalControlTVSurfacesHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "ParentalGateLifecycleHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "ParentalListFooterHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "ParentalLockingHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "ParentalSensitiveFunnelsHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "ParentalSensitiveReplaceHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "ParentalSensitiveWriteJobsHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "PhonePlayerSheetMeasureHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "PlaybackMemoHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "PlaybackPresencePublisherHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "PlaybackStartPermitBookingHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "PlaybackStartPermitHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "PlayerAutoRotateHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "PlayerHapticsHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "PlayerHapticsWiringHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "PlayerOverlayLayoutInsetsHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "PlayerSegmentMarksHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "PlayerStageFixtureHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "PlayerStateSurfaceMeasureHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "PlayerSurfaceIdentityHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "PosterBadgeLocalizationHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "PosterFallbackChainHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "PosterGridJumpRailMeasureHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "PosterGridMeasureHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "PosterGridNavigationTitleHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "PosterGridSeriesIsolationHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "PublisherYieldHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "RailAndGridMeasureHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "RailArtworkPosterChainHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "ResetSignalCursorHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "ResetSignalMonitorHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "ResetStartGateHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "RestartingTaskHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SearchTitleListHostedSupport.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SearchTitleListHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SearchTitleListImageHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SearchTitleListTapHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SecondaryButtonDisabledHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SeriesDetailVisibleOutputHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SeriesDownloadsHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SeriesEnrichmentFlowHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SeriesEpisodeEntriesHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SeriesEpisodeEyebrowHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SeriesPartMeasureHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SeriesSegmentContextRuleHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SeriesStandChoiceHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SeriesStandHostedSupport.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SeriesStandHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SeriesStandRunsHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SeriesStandSeasonCarryHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SeriesStandSignalHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SeriesVersionClassHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SeriesVersionExtraHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SeriesVersionHostedSupport.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SeriesVersionPureHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SeriesVersionReturnHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SeriesVersionScreenHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SeriesVersionStateHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SettingsActionRowDisabledHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SettingsLibraryHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SettingsLibraryTVHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SettingsOverviewHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SettingsRowMeasureHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SkipOfferCountdownHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SkipOfferCountdownStateHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SkipOfferPresentationHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SkipOfferSettingHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SkipOfferSystemActionsHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SourceChannelListTitleGateHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SourceEditViewQueryIdentityHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SourceSettingsRoutingHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SourceSwitchCountHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SourceSwitchImageStageHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "SourceSwitchTimingHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "StagePosterStoreHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "StageSeriesPlayDialogHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "StageSeriesPlayHomeHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "StageSeriesPlayHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "StageSeriesPlayOrderHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "StartChoiceBausteineHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "StartChoiceGateHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "StartStageEnrichmentHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "StartStageMeasureHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "StartStagePlayButtonHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "StartStageRebuildHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "TitleFavoriteEntryHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "TitleFavoriteGoneHoldHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "TitleFavoriteGoneHostedSupport.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "TitleFavoriteGoneHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "TitleFavoriteHostedSupport.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "TitleFavoriteHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "TitleFavoriteM3UHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "TitleFavoriteSeriesHostedSupport.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "TitleFavoriteSeriesHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "TitleFavoriteSettleTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "TitleFavoriteSlotGoneHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "TitleFavoriteSlotHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "TitleKeyRehealFollowUpHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "TitleKeyRehealHostedSupport.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "TitleListCaptureHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "TitleResumeOfferHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "TitleStarSwitchHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "TMDBHostedFake.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "TopShelfLinkResolutionHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "TopShelfLinkRoutingHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "TopShelfLockProofHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "TopShelfOrderHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "TopShelfStageMappingHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "TopShelfStageSettleHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "TopShelfStageTitlesHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "TrendingRailHostedFixture.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "TrendingRailLockHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "TrendingRailMatchesFixture.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "TrendingRailStoreDueHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "TrendingRailStoreHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "TrendingRailStoreMatchesHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "TrendingRailStoreMatchesResetHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "TrendingRailStoreRefreshHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "TrendingSelectionRoutingHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "UITestEpisodeSegmentsHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "UITestStoreFixtureHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "VersionRememberingHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "VLCArchiveHandoffPhaseHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "VLCArchiveStandbyLifecycleHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "VLCArchiveTakeoverHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "VLCArchiveTestStream.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "VLCArchiveTransferContractHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "VLCEngineTestSupport.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "VLCEventProvenanceHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "VLCHeldPauseHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "VLCHeldResumeHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "VLCHeldResumeReviewHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "VLCLifecycleCharacterizationHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "VLCPlaybackConfigurationHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "VLCRequestHeaderHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "VLCRunGateHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "VLCStartLatencyHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "VLCTeardownHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+            { "path": "VLCTrackCharacterizationHostedTests.swift", "target-membership": [ "IPTVCore-HostedTests/compile-sources" ] },
+          ],
+        }, {
+          "kind": "group",
+          "path": "iOS",
+          "children": [
+            { "path": "AlphabetJumpRail.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "AppClientIdentity.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "AppOrientationDelegate.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "Assets.xcassets", "target-membership": [ "IPTVPlayer-iOS/resources" ] },
+            { "path": "CatalogGroupGridScreen+JumpRail.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "CredentialPairingScanView.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "CredentialPairingScanView+Design.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "CredentialPairingScanView+Messages.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "CredentialPairingScanView+Scanning.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "CredentialPairingSendDraftView.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "CredentialPairingSendDraftView+Design.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "CredentialPairingSendKeyView.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "CredentialPairingSendPage.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "DownloadMigrationPresentation.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "DownloadService.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "DownloadService+Access.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "DownloadService+Presence.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "DownloadService+Reset.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "DownloadService+ResetGate.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "DownloadService+Restart.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "DownloadsRowView.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "DownloadsScreen.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "EPGSourceAddScreen.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "EPGSourceDetailScreen.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "EPGSourceRowView.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "EPGSyncBackgroundRuntime.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "ImportBackgroundRuntime.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "Info.plist" },
+            { "path": "IPTVPlayer-iOS-Debug.entitlements" },
+            { "path": "IPTVPlayer-iOS.entitlements" },
+            { "path": "IPTVPlayeriOSApp.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "LegalNoticesScreen.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "PlaylistTransferService.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "PlaylistTransferService+Delegate.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "PlaylistTransferService+Transfer.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "PrivacyInfo.xcprivacy", "target-membership": [ "IPTVPlayer-iOS/resources" ] },
+            { "path": "QRScannerRepresentable.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "ResetConfirmationScreen.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "SeriesGroupGridScreen+JumpRail.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "SettingsDownloadsSection.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "SettingsLibraryPage.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "SettingsMDBListPage.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "SettingsMDBListSection.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "SettingsTVProgrammePage.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "URLSessionDownloadTransport.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "URLSessionDownloadTransport+Suspension.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "URLSessionRedirectProbe.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            {
+              "kind": "group",
+              "path": "ContentOverview",
+              "children": [
+                { "path": "ContentOverviewContent+Sections.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+                { "path": "ContentOverviewPage.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+                { "path": "ContentOverviewRowView.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+                { "path": "LockedChannelsScreen.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+              ],
+            }, {
+              "kind": "variant-group",
+              "name": "InfoPlist.strings",
+              "target-membership": [
+                "IPTVPlayer-iOS/resources",
+              ],
+              "children": [
+                {
+                  "path": "de.lproj/InfoPlist.strings",
+                }, {
+                  "path": "en.lproj/InfoPlist.strings",
+                },
+              ],
+            }, {
+              "kind": "group",
+              "path": "Onboarding",
+              "children": [
+                { "path": "OnboardingPageLayout.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+                { "path": "OnboardingPagesScenes.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+                { "path": "OnboardingPagesView.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+              ],
+            }, {
+              "kind": "group",
+              "path": "ParentalControl",
+              "children": [
+                { "path": "LocalDeviceOwnerAuthenticator.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+                { "path": "ParentalAppSwitcherCover.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+                { "path": "ParentalPINSheet.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+                { "path": "ParentalSensitiveGateView.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+                { "path": "SettingsParentalControlPage.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+              ],
+            },
+          ],
+        }, {
+          "kind": "group",
+          "path": "Shared",
+          "children": [
+            {
+              "path": "ActiveSourceStore.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "AppBootstrapView.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "AppEntryView.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "AppOrientationLock.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "AppPlaybackEngineFactory.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "AppResetController.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "AppResetController+Emergency.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "AppResetController+EngineCall.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "AppResetController+Finish.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "AppResetController+Remote.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "AppResetEmergencyText.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "AppResetFailureOffer.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "AppResetMarkerSwitch.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "AppResetProgressScreen.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "AppResetRemoteText.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "AppResetScopeText.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "AppResetStepText.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "AppResetStoreUnavailable.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "AppResetStoreUnavailableCard.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "AppRootView.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "AppRootView+AutoRefresh.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "AppRootView+HeadlessHome.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "AppRootView+PlaylistResume.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "AppRootView+ResetSignals.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "AppRootView+Stacks.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "AppRouter.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "AppTab+ContentSection.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "AppVersionLabel.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "AutoplayCountdownOverlay.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "AutoRefreshSetting.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "AVKitPiPPresentation.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "AVPlayerViewControllerRepresentable.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "CardFaceHolds.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "CatalogCategoryStyle.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "CatalogGridScreen.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "CatalogGridScreen+CountProbe.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "CatalogGridScreen+FavoriteCount.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "CatalogGridScreen+Header.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "CatalogGridScreen+Hero.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "CatalogGridScreen+LanguageFilter.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "CatalogGridScreen+Rows.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "CatalogGroupGridScreen.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "CatalogGroupGridScreen+CardActions.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "CatalogGroupGridScreen+Grid.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "CatalogGroupGridScreen+Jump.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "CatalogGroupGridScreen+Sort.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "CatalogHeroAdoption.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "CatalogHeroHeader.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "CatalogHeroStore.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "CatalogHeroStore+Persistence.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "CatalogHeroStore+Titles.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "CatalogItemMapping.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "CatalogPosterGridLayout.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "ChannelGroupScreen.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "ChannelGroupScreen+Grid.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "ChannelGroupScreen+Loading.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "ChannelGroupScreen+Page.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "ChannelPlaybackSelection.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "ChannelRouting.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "ChannelRow.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "ChannelRowText.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "CloudKitAccountStatusText.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "ContinueEpisodeArtwork.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "CountedText.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "CredentialPairingStore.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "DestructiveActionLabel.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "DetailCastRail.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "DetailComponents.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "DetailDirectoryVisit.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "DetailEnrichmentFlows.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "DetailEntryOwnership.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "DetailFavoriteToggle.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "DetailFlowLayout.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "DetailHead.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "DetailHeadReveal.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "DetailMetadataStore.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "DetailRatingComposer.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "DetailRatingsLoading.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "DetailScreenSessionCache.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "DetailStates.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "DetailVersionControl.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "DetailVersionPresentation.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "DetailVersionVisit.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "DialogButtonLayout.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "DialogButtonStyle.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "DiscoverGroupSelectionLoader+Live.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "DiscoverGroupSelectionScreen.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "DiscoverGroupSelectionStore.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "DiscoverGroupSelectionTarget.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "DownloadActionButton.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "DownloadPromptState.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "DownloadStatusPresentation.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "DownloadUIController.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "DuoToolbarModifiers.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "EmptySourceRefreshDialog.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "EPGGridCellInfoActions.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "EPGGridLane.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "EPGGridTimeAxis.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "EPGGridView.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "EPGGridViewStore.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "EPGProgrammeInfoSheet.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "EPGSourceFormLogic.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "EPGSourcesModel.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "EPGSourcesText.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "EPGSourceTVRules.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "EPGSourceWriteModel.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "EPGSourceWriteModel+Forms.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "EpisodeSegmentsEnvironment.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "EpisodeSegmentServiceFactory.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "EpisodeSegmentSourceSync.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "ErrorMessages.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "ExpandableText.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "FavoritesProbe.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "FavoritesScreen.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "FavoritesScreen+Grid.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "FavoritesScreen+TitleList.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "FavoritesScreen+TitleRemove.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "GridTitleFavorites.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "GridTitleFavorites+Menu.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "GridTitleFavorites+Screen.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "GroupedEntry.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "GroupedEntryListTap.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HeroHorizontalPanGesture.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HeroSessionSeedStore.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HeroStageFavoriteCountLoader.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HeroStageFields.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HomeFavoriteGone.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HomeHeroSlideshow.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HomeRailOverviewScreen.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HomeRailPreheatPlan.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HomeScreen.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HomeScreen+CardHolds.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HomeScreen+ContentSections.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HomeScreen+ContinueLock.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HomeScreen+ContinueSeriesTitles.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HomeScreen+ContinueTitles.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HomeScreen+ContinueWatching.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HomeScreen+ContinueWatchingBundling.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HomeScreen+ContinueWatchingRouting.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HomeScreen+ContinueWatchingVisibility.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HomeScreen+Discover.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HomeScreen+Favorites.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HomeScreen+FavoriteStage.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HomeScreen+FavoriteTitles.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HomeScreen+GroupedEntry.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HomeScreen+HeroContent.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HomeScreen+HeroContentImages.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HomeScreen+HeroPlayback.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HomeScreen+HeroSeriesPlay.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HomeScreen+HeroSlideBuild.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HomeScreen+HeroSlides.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HomeScreen+LockEpoch.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HomeScreen+PosterRefresh.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HomeScreen+RailData.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HomeScreen+RailHeaders.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HomeScreen+SourceSwitch.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HomeScreen+StageEnrichment.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HomeScreen+TitleListProbe.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HomeScreen+TopShelfOrder.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HomeScreen+Trending.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HomeScreen+TrendingLock.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HomeStageDisplay.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HomeStageEnrichment.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "HotReloadSupport.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "IdleTimerGuard.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "ImportFlowController.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "ImportFlowController+Progress.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "ImportFlowController+Reservation.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "ImportFlowController+Types.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "ImportProgressScreen.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "ImportProgressText.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "InstallIdentity.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "JumpWindowState.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "LiveGroupPreheater.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "LiveListScreen.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "LiveListScreen+Header.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "LiveListScreen+Rows.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "Localizable.xcstrings",
+              "target-membership": [
+                "IPTVPlayer-iOS/resources",
+                "IPTVPlayer-tvOS/resources",
+                "IPTVPlayer-TopShelf/resources",
+              ],
+            }, {
+              "path": "LocalNetworkConsent.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "LocalPresenceController.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "Log.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "M3USeriesDetailEntry.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "M3USeriesDetailScreen.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "M3USeriesDetailScreen+Downloads.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "M3USeriesDetailScreen+EpisodePlots.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "M3USeriesDetailScreen+Episodes.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "M3USeriesDetailScreen+EpisodeStand.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "M3USeriesDetailScreen+OtherVersion.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "M3USeriesDetailScreen+Progress.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "M3USeriesDetailScreen+Ratings.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "M3USeriesDetailScreen+Versions.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "M3USeriesHiddenGroups.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "M3USeriesTitleFavorite.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "MDBListEnvironment.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "MDBListKeyTransfer.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "MetricKitDiagnostics.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "ModelSaveTicks.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "MoreHubView.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "MovieDetailEntry.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "MovieDetailScreen.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "MovieDetailScreen+Downloads.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "MovieDetailScreen+Enrichment.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "MovieDetailScreen+OtherVersion.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "MovieDetailScreen+PlayerOverlay.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "MovieDetailScreen+Progress.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "MovieDetailScreen+Ratings.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "MovieDetailScreen+TV.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "MovieDetailScreen+Versions.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "NetworkClassMonitor.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "NetworkLocalLinkTransport.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "NowNextViewStore.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "OtherVersionOffer.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PairingSecretValidation.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PhoneChannelListSheet.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PhoneImportProgressScreen.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PhonePlayerLiveOverlay.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PhonePlayerOverlay.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PhonePlayerOverlay+CenterCluster.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PhonePlayerOverlayTitleRow.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PhonePlayerProgrammeInfoControls.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PhonePlayerTrackSheet.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PhonePlayerTrackSheetControls.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PhoneProgrammeInfoSheet.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PiPPlaybackHolder.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PiPPlaybackHolder+DetachedObservation.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PiPPlaybackHolder+Reset.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PiPSessionPresentation.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PlatformModifiers.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PlaybackMemo.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PlaybackPresencePublisher.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PlaybackPresencePublisher+Ports.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PlaybackPresencePublisher+Yield.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PlaybackStartConfirmation.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PlayerControlsMetrics.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PlayerFailure+Localization.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PlayerHaptics.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PlayerOverlayContext+AppMapping.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PlayerPlaybackSurface.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PlayerPlaybackSurface+AVKit.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PlayerPresenceTracker.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PlayerScreen.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PlayerScreen+Gate.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PlayerScreen+OtherVersion.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PlayerScreen+SkipOffer.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PlayerSegmentMarks.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PlayerStageCapsule.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PlayerStageDialogProbe.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PlayerStageFixture.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PlayerStageHarness.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PlayerStageHarness+Phone.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PlayerStageHarness+TV.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PlayerStageRadioLogos.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PlayerSwipeDismissGesture.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PlayerVersionOffer.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PlayerZapBanner.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PlaylistStagingSignal.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PresenceBootstrapModifier.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "PresenceService.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "ProviderWaitCard.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "QRCodeImage.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "QuietFailureLogging.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "RailArtworkStore.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "RailArtworkStore+PosterLookup.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "RecentSearchesView.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "RecentSearchStore.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "ResetBlockedStartBanner.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "ResetSignalMonitor.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SearchLayoutMetrics.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SearchLiveRow.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SearchProbe.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SearchScreen.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SearchScreen+Results.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SearchScreen+TitleList.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SeriesCTALabel.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SeriesDetailDisplay.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SeriesDetailDisplay+TV.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SeriesDetailEntry.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SeriesDetailScreen.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SeriesDetailScreen+Downloads.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SeriesDetailScreen+EpisodePlots.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SeriesDetailScreen+EpisodeStand.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SeriesDetailScreen+Layout.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SeriesDetailScreen+OtherVersion.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SeriesDetailScreen+PlayerOverlay.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SeriesDetailScreen+Progress.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SeriesDetailScreen+Ratings.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SeriesDetailScreen+Versions.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SeriesDownloadSupport.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SeriesEpisodePresentation.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SeriesEpisodeRow.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SeriesEpisodeStand.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SeriesGroupGridScreen.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SeriesGroupGridScreen+CardActions.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SeriesGroupGridScreen+Grid.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SeriesGroupGridScreen+Jump.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SeriesSeasonSegmentRow.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SeriesSegmentContext.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SeriesTitleFavorite.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SettingsAboutSection.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SettingsAppearanceSection.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SettingsAutoRefreshSection.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SettingsDiscoverSection.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SettingsiCloudSection.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SettingsMDBListPresentation.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            },
+            { "path": "SettingsOverview.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            { "path": "SettingsPages.swift", "target-membership": [ "IPTVPlayer-iOS/compile-sources" ] },
+            {
+              "path": "SettingsPlaybackSection.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SettingsResetSection.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SettingsSearchSection.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SettingsSectionsVisibilitySection.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SettingsSelectionRow.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SettingsTitleGroupingSection.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SettingsTMDBSection.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SettingsView.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SkipOfferButton.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SkipOfferPresentation.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SkipOfferSetting.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SkipOfferSystemActions.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SkipOfferSystemActionsHost.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SourceChannelListView.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SourceEditForm+Fields.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SourceEditView.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SourceEditView+Actions.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SourceFormLogic+ErrorDescription.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SourceImporterFactory.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SourceManagementSection.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SourceManagementSupport.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SourceSwitchCoordinator.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SourceSwitchCoordinator+AutoRefresh.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SourceSwitchCoordinator+EmptyRefresh.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SourceSwitchCoordinator+Stages.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SourceSwitchPreparation.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SourceSwitchProgressScreen.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SourceSwitchTiming.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SourceWriteJobs.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SplashScreenView.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SplashScreenView+Layers.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "StagePosterStore.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "StageSeriesPlayCoordinator.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "StartChoice.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "StoreLoadFailureView.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "SubscriptionExpiryPresentation.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "TitleFavoriteGoneHold.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "TitleFavoriteGoneRunner.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "TitleFavoriteSettle.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "TitleFavoriteSlot.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "TitleFavoriteStar.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "TitleFavoriteToggle.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "TitleKeyRehealAnnouncement.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "TitleKeyRehealStand.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "TitleListCapture.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "TMDBAddressLine.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "TMDBKeyVendingBootstrap.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "TopShelfLinkRouting.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "TopShelfStageMapping+Settle.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "TopShelfStageMapping+Titles.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "TopShelfStagePublishing.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "TrendingRailStore+Persistence.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "TVPlayerOverlay.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "TVPlayerOverlayTime.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "TVPlayerPanels.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "TVPlayerTrackPanel.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "TVSettingsNavigation.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "UITestEpisodeSegments.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "UITestStoreFixture.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "VideoGravityButton.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "VLCPlaybackEngine.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "VLCPlaybackEngineClock.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "VLCPlaybackEngineEvents.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "VLCPlaybackEngineGate.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "VLCPlaybackEngineHeldResume.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "VLCPlaybackEngineRunControl.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "VLCPlaybackEngineRunEnd.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "VLCPlaybackEngineStallRecovery.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "VLCPlaybackEngineTracks.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "VLCPlayerControls.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "VLCPlayerEventRelay.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "path": "VLCVideoSurface.swift",
+              "target-membership": [
+                "IPTVPlayer-iOS/compile-sources",
+                "IPTVPlayer-tvOS/compile-sources",
+              ],
+            }, {
+              "kind": "group",
+              "path": "ContentOverview",
+              "children": [
+                {
+                  "path": "ContentOverviewAccess.swift",
+                  "target-membership": [
+                    "IPTVPlayer-iOS/compile-sources",
+                    "IPTVPlayer-tvOS/compile-sources",
+                  ],
+                }, {
+                  "path": "ContentOverviewPresentation.swift",
+                  "target-membership": [
+                    "IPTVPlayer-iOS/compile-sources",
+                    "IPTVPlayer-tvOS/compile-sources",
+                  ],
+                }, {
+                  "path": "ContentOverviewSurface.swift",
+                  "target-membership": [
+                    "IPTVPlayer-iOS/compile-sources",
+                    "IPTVPlayer-tvOS/compile-sources",
+                  ],
+                },
+              ],
+            }, {
+              "kind": "group",
+              "path": "Import",
+              "children": [
+                {
+                  "path": "ImportProgressArt.swift",
+                  "target-membership": [
+                    "IPTVPlayer-iOS/compile-sources",
+                    "IPTVPlayer-tvOS/compile-sources",
+                  ],
+                }, {
+                  "path": "ImportProgressScreen+Actions.swift",
+                  "target-membership": [
+                    "IPTVPlayer-iOS/compile-sources",
+                    "IPTVPlayer-tvOS/compile-sources",
+                  ],
+                },
+              ],
+            }, {
+              "kind": "group",
+              "path": "Legal",
+              "children": [
+                {
+                  "path": "LegalNoticesText.swift",
+                  "target-membership": [
+                    "IPTVPlayer-iOS/compile-sources",
+                    "IPTVPlayer-tvOS/compile-sources",
+                  ],
+                }, {
+                  "path": "LicenseTextScreen.swift",
+                  "target-membership": [
+                    "IPTVPlayer-iOS/compile-sources",
+                    "IPTVPlayer-tvOS/compile-sources",
+                  ],
+                }, {
+                  "path": "LuminaTV-GPL-3.0.txt",
+                  "target-membership": [
+                    "IPTVPlayer-iOS/resources",
+                    "IPTVPlayer-tvOS/resources",
+                  ],
+                }, {
+                  "path": "VLCKit-LGPL-2.1.txt",
+                  "target-membership": [
+                    "IPTVPlayer-iOS/resources",
+                    "IPTVPlayer-tvOS/resources",
+                  ],
+                },
+              ],
+            }, {
+              "kind": "group",
+              "path": "Onboarding",
+              "children": [
+                {
+                  "path": "OnboardingModel.swift",
+                  "target-membership": [
+                    "IPTVPlayer-iOS/compile-sources",
+                    "IPTVPlayer-tvOS/compile-sources",
+                  ],
+                }, {
+                  "path": "OnboardingSceneArt.swift",
+                  "target-membership": [
+                    "IPTVPlayer-iOS/compile-sources",
+                    "IPTVPlayer-tvOS/compile-sources",
+                  ],
+                },
+              ],
+            }, {
+              "kind": "group",
+              "path": "ParentalControl",
+              "children": [
+                {
+                  "path": "ParentalContentGate.swift",
+                  "target-membership": [
+                    "IPTVPlayer-iOS/compile-sources",
+                    "IPTVPlayer-tvOS/compile-sources",
+                  ],
+                }, {
+                  "path": "ParentalDigitPadState.swift",
+                  "target-membership": [
+                    "IPTVPlayer-iOS/compile-sources",
+                    "IPTVPlayer-tvOS/compile-sources",
+                  ],
+                }, {
+                  "path": "ParentalGatePanel.swift",
+                  "target-membership": [
+                    "IPTVPlayer-iOS/compile-sources",
+                    "IPTVPlayer-tvOS/compile-sources",
+                  ],
+                }, {
+                  "path": "ParentalListFooter.swift",
+                  "target-membership": [
+                    "IPTVPlayer-iOS/compile-sources",
+                    "IPTVPlayer-tvOS/compile-sources",
+                  ],
+                }, {
+                  "path": "ParentalLockMenu.swift",
+                  "target-membership": [
+                    "IPTVPlayer-iOS/compile-sources",
+                    "IPTVPlayer-tvOS/compile-sources",
+                  ],
+                }, {
+                  "path": "ParentalPINFlow.swift",
+                  "target-membership": [
+                    "IPTVPlayer-iOS/compile-sources",
+                    "IPTVPlayer-tvOS/compile-sources",
+                  ],
+                }, {
+                  "path": "ParentalPINSubmitter.swift",
+                  "target-membership": [
+                    "IPTVPlayer-iOS/compile-sources",
+                    "IPTVPlayer-tvOS/compile-sources",
+                  ],
+                }, {
+                  "path": "ParentalSensitiveAreaCopy.swift",
+                  "target-membership": [
+                    "IPTVPlayer-iOS/compile-sources",
+                    "IPTVPlayer-tvOS/compile-sources",
+                  ],
+                },
+              ],
+            },
+          ],
+        }, {
+          "kind": "group",
+          "path": "TopShelf",
+          "children": [
+            { "path": "Info.plist" },
+            { "path": "IPTVPlayer-TopShelf.entitlements" },
+            { "path": "TopShelfContentProvider.swift", "target-membership": [ "IPTVPlayer-TopShelf/compile-sources" ] },
+          ],
+        }, {
+          "kind": "group",
+          "path": "tvOS",
+          "children": [
+            { "path": "AppPresenceDelegate.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "Assets.xcassets", "target-membership": [ "IPTVPlayer-tvOS/resources" ] },
+            { "path": "CatalogGridScreen+TVLayout.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "CatalogGroupGridScreen+TVLayout.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "ChannelGroupScreen+TVGrid.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "ChannelGroupScreen+TVLayout.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "CredentialPairingReceiveView.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "HomeRailOverviewScreen+TVLayout.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "HomeScreen+TVLayout.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "Info.plist" },
+            { "path": "IPTVPlayer-tvOS-Debug.entitlements" },
+            { "path": "IPTVPlayer-tvOS.entitlements" },
+            { "path": "IPTVPlayertvOSApp.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "LiveListScreen+TVLayout.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "PrivacyInfo.xcprivacy", "target-membership": [ "IPTVPlayer-tvOS/resources" ] },
+            { "path": "SeriesGroupGridScreen+TVLayout.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "TopShelfStagePublisher.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "TVAlphabetJumpRail.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "TVCategoryCardGrid.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "TVContinueWatchingCard.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "TVDetailFixture.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "TVDetailInfoSection.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "TVDetailRatingRow.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "TVDetailStage.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "TVDetailStageView.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "TVDetailStageView+Image.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "TVEPGSourcesFixture.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "TVFocusPosterCard.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "TVFocusPosterMetadataStore.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "TVHiddenSectionRow.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "TVHomeHeroStage.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "TVHomeHeroStage+Header.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "TVLiveChannelRow.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "TVMovieDetailLayout.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "TVMovieDetailLayout+Buttons.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "TVMovieTapFixture.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "TVPosterGridChrome.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "TVReadingBlock.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "TVSeriesDetailFixture.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "TVSeriesDetailLayout.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "TVSeriesDetailLayout+Buttons.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "TVSeriesDetailLayout+Episodes.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "TVSeriesEpisodeRow.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "TVSeriesInfoScreen.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "TVSeriesStateViews.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "TVSortCircleButton.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "TVStageScrollArrow.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "TVVersionButton.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "TVVersionFixture.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "TVVersionHarness.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            { "path": "TVVersionRasterFixture.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+            {
+              "kind": "group",
+              "path": "ContentOverview",
+              "children": [
+                { "path": "TVContentOverviewContent+Sections.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVContentOverviewRowView.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVContentOverviewScreen.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVLockedChannelsScreen.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+              ],
+            }, {
+              "kind": "variant-group",
+              "name": "InfoPlist.strings",
+              "target-membership": [
+                "IPTVPlayer-tvOS/resources",
+              ],
+              "children": [
+                {
+                  "path": "de.lproj/InfoPlist.strings",
+                }, {
+                  "path": "en.lproj/InfoPlist.strings",
+                },
+              ],
+            }, {
+              "kind": "group",
+              "path": "Onboarding",
+              "children": [
+                { "path": "OnboardingStoryboardScenes.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "OnboardingStoryboardView.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+              ],
+            }, {
+              "kind": "group",
+              "path": "ParentalControl",
+              "children": [
+                { "path": "TVDeviceOwnerAuthenticator.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVParentalPINScreen.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVParentalSensitiveGate.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVSettingsParentalControlPane.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+              ],
+            }, {
+              "kind": "group",
+              "path": "Settings",
+              "children": [
+                { "path": "TVActionRowLabel.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVAddSourceFormScreen.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVAddSourceFormScreen+Draft.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVAddSourceResultScreen.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVAddSourceTypeScreen.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVCategorySelectionScreen.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVDialogButtonRow.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVDraftReceiveScreen.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVEPGSourceCard.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVEPGSourceDetailScreen.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVEPGSourceForms.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVLegalNoticesScreen.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVMDBListTransferScreen.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVPairingEntryCard.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVResetConfirmationScreen.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVSelectionRowLabel.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVSettingsAboutPane.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVSettingsAppearancePane.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVSettingsEmptyStatePane.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVSettingsiCloudPane.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVSettingsLibraryPane.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVSettingsMDBListCard.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVSettingsPlaybackPane.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVSettingsRail.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVSettingsResetPane.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVSettingsSearchPane.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVSettingsSectionsVisibilityCard.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVSettingsSourceCard.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVSettingsSourcesPane.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVSettingsSplitView.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVSettingsTitleGroupingCard.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVSettingsTMDBPane.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVSettingsTVProgrammePane.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVSourceDetailScreen.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVSourceDetailScreen+Startseite.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVSourceDetailScreen+Zugang.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVSourceEPGScreen.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+                { "path": "TVStatusLabel.swift", "target-membership": [ "IPTVPlayer-tvOS/compile-sources" ] },
+              ],
+            },
+          ],
+        }, {
+          "kind": "group",
+          "path": "tvOSUITests",
+          "children": [
+            { "path": "AddSourceFlowUITests.swift", "target-membership": [ "IPTVPlayer-tvOSUITests/compile-sources" ] },
+            { "path": "ArchivePlayerFocusUITests.swift", "target-membership": [ "IPTVPlayer-tvOSUITests/compile-sources" ] },
+            { "path": "DetailFocusUITests.swift", "target-membership": [ "IPTVPlayer-tvOSUITests/compile-sources" ] },
+            { "path": "DetailFocusUITests+EntfernteFassung.swift", "target-membership": [ "IPTVPlayer-tvOSUITests/compile-sources" ] },
+            { "path": "DetailFocusUITests+Fassung.swift", "target-membership": [ "IPTVPlayer-tvOSUITests/compile-sources" ] },
+            { "path": "DetailFocusUITests+FassungFehler.swift", "target-membership": [ "IPTVPlayer-tvOSUITests/compile-sources" ] },
+            { "path": "DetailFocusUITests+FassungFokusStart.swift", "target-membership": [ "IPTVPlayer-tvOSUITests/compile-sources" ] },
+            { "path": "DetailFocusUITests+FassungMenue.swift", "target-membership": [ "IPTVPlayer-tvOSUITests/compile-sources" ] },
+            { "path": "DetailFocusUITests+FassungWeitere.swift", "target-membership": [ "IPTVPlayer-tvOSUITests/compile-sources" ] },
+            { "path": "DetailFocusUITests+Favoriten.swift", "target-membership": [ "IPTVPlayer-tvOSUITests/compile-sources" ] },
+            { "path": "DetailFocusUITests+Folgenstand.swift", "target-membership": [ "IPTVPlayer-tvOSUITests/compile-sources" ] },
+            { "path": "DetailFocusUITests+Info.swift", "target-membership": [ "IPTVPlayer-tvOSUITests/compile-sources" ] },
+            { "path": "DetailFocusUITests+Raster.swift", "target-membership": [ "IPTVPlayer-tvOSUITests/compile-sources" ] },
+            { "path": "DetailFocusUITests+Serie.swift", "target-membership": [ "IPTVPlayer-tvOSUITests/compile-sources" ] },
+            { "path": "DetailFocusUITests+Tipp.swift", "target-membership": [ "IPTVPlayer-tvOSUITests/compile-sources" ] },
+            { "path": "DetailFocusUITests+TitelStern.swift", "target-membership": [ "IPTVPlayer-tvOSUITests/compile-sources" ] },
+            { "path": "DetailFocusUITests+Weiterschauen.swift", "target-membership": [ "IPTVPlayer-tvOSUITests/compile-sources" ] },
+            { "path": "DetailFocusUITests+Wertungen.swift", "target-membership": [ "IPTVPlayer-tvOSUITests/compile-sources" ] },
+            { "path": "EPGSourcesFocusUITests.swift", "target-membership": [ "IPTVPlayer-tvOSUITests/compile-sources" ] },
+            { "path": "ResetEmergencyUITests.swift", "target-membership": [ "IPTVPlayer-tvOSUITests/compile-sources" ] },
+            { "path": "SettingsLibraryFocusUITests.swift", "target-membership": [ "IPTVPlayer-tvOSUITests/compile-sources" ] },
+            { "path": "SkipOfferSystemActionsUITests.swift", "target-membership": [ "IPTVPlayer-tvOSUITests/compile-sources" ] },
+            { "path": "StoreRecoveryUITests.swift", "target-membership": [ "IPTVPlayer-tvOSUITests/compile-sources" ] },
+            { "path": "TabBarReturnUITests.swift", "target-membership": [ "IPTVPlayer-tvOSUITests/compile-sources" ] },
+          ],
+        },
+      ],
+    }, {
+      "kind": "group",
+      "path": "Packages",
+      "children": [
+        { "path": "<PROJECT>/Packages/IPTVCore" },
+      ],
+    }, {
+      "kind": "group",
+      "name": "Products",
+      "children": [
+        { "path": "<PRODUCTS>/IPTVCore-HostedTests.xctest", "id": "1EF2BA34E88ECED6872FD9A4", "index": false },
+        { "path": "<PRODUCTS>/IPTVPlayer-iOS.app", "id": "EC552B7B586CD5113D7FAA4C", "index": false },
+        { "path": "<PRODUCTS>/IPTVPlayer-TopShelf.appex", "id": "D277CDD87D0A74400A6557EE", "index": false, "target-membership": [ { "build-phase": "IPTVPlayer-tvOS/copy/Embed Foundation Extensions", "header-preservation": "remove-on-copy" } ] },
+        { "path": "<PRODUCTS>/IPTVPlayer-tvOS.app", "id": "879D2E73BFE27F929A22445B", "index": false },
+        { "path": "<PRODUCTS>/IPTVPlayer-tvOSUITests.xctest", "id": "1B3A2E34C53C804B9CD082FC", "index": false },
+      ],
+    },
+  ],
+  "targets": [
+    {
+      "name": "IPTVPlayer-iOS",
+      "id": "95F02A9858A0ED80C764852E",
+      "product": "Products/IPTVPlayer-iOS.app",
+      "product-type": "application",
+      "legacy-provisioning-style": "automatic",
+      "legacy-team-id": "7R99VXMWEU",
+      "build-phases": [
+        "compile-sources",
+        "resources",
+        "frameworks",
+      ],
+      "package-product-members": [
+        {
+          "product-name": "IPTVDesignSystem",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "product-name": "IPTVDownloads",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "product-name": "IPTVEPG",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "product-name": "IPTVKeyVending",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "product-name": "IPTVMetadata",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "product-name": "IPTVPairing",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "product-name": "IPTVPlayback",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "product-name": "IPTVPlayerSession",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "product-name": "IPTVPresenceCloud",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "product-name": "IPTVPresenceLocal",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "product-name": "IPTVPresentation",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "product-name": "IPTVSync",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "product-name": "IPTVTopShelf",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "vlckit",
+          "product-name": "VLCKit",
+          "build-phase": { "build-phase": "frameworks" },
+        },
+      ],
+      "build-settings": {
+        "ASSETCATALOG_COMPILER_APPICON_NAME": "AppIcon",
+        "CODE_SIGN_ENTITLEMENTS[config=Debug]": "Apple/iOS/IPTVPlayer-iOS-Debug.entitlements",
+        "CODE_SIGN_ENTITLEMENTS[config=Release]": "Apple/iOS/IPTVPlayer-iOS.entitlements",
+        "CODE_SIGN_IDENTITY": "iPhone Developer",
+        "CURRENT_PROJECT_VERSION": "37",
+        "GENERATE_INFOPLIST_FILE": "YES",
+        "INFOPLIST_FILE": "Apple/iOS/Info.plist",
+        "INFOPLIST_KEY_CFBundleDisplayName": "LuminaTV",
+        "INFOPLIST_KEY_CFBundleLocalizations": "de en",
+        "INFOPLIST_KEY_LSApplicationCategoryType": "public.app-category.video",
+        "INFOPLIST_KEY_NSCameraUsageDescription": "LuminaTV nutzt die Kamera, um den QR-Code deiner Apple TV zu scannen und Zugangsdaten zu übertragen.",
+        "INFOPLIST_KEY_NSFaceIDUsageDescription": "LuminaTV nutzt Face ID, damit du den Jugendschutz ohne PIN entsperren und eine vergessene Jugendschutz-PIN zurücksetzen kannst.",
+        "INFOPLIST_KEY_NSLocalNetworkUsageDescription": "LuminaTV sucht im lokalen Netzwerk nach deinen anderen Geräten — für die QR-Kopplung mit Apple TV und damit sich deine Geräte bei Wiedergabe und Downloads nicht gegenseitig stören.",
+        "INFOPLIST_KEY_UISupportedInterfaceOrientations": "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight",
+        "INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad": "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown",
+        "LD_RUNPATH_SEARCH_PATHS": [
+          "$(inherited)",
+          "@executable_path/Frameworks",
+        ],
+        "MARKETING_VERSION": "2.0",
+        "PRODUCT_BUNDLE_IDENTIFIER": "de.lokalwerk.iptv.ios",
+        "SDKROOT": "iphoneos",
+        "TARGETED_DEVICE_FAMILY": "1,2",
+      },
+    }, {
+      "name": "IPTVPlayer-tvOS",
+      "id": "999E2BBEFAD14D821DD06D1B",
+      "product": "Products/IPTVPlayer-tvOS.app",
+      "product-type": "application",
+      "legacy-provisioning-style": "automatic",
+      "legacy-team-id": "7R99VXMWEU",
+      "dependencies": [
+        "IPTVPlayer-TopShelf",
+      ],
+      "build-phases": [
+        "compile-sources",
+        "resources",
+        "frameworks",
+        {
+          "kind": "copy",
+          "name": "Embed Foundation Extensions",
+          "bundle-base-path": "plugins-directory",
+        },
+      ],
+      "package-product-members": [
+        {
+          "product-name": "IPTVDesignSystem",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "product-name": "IPTVDownloads",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "product-name": "IPTVEPG",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "product-name": "IPTVKeyVending",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "product-name": "IPTVMetadata",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "product-name": "IPTVPairing",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "product-name": "IPTVPlayback",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "product-name": "IPTVPlayerSession",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "product-name": "IPTVPresenceCloud",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "product-name": "IPTVPresenceLocal",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "product-name": "IPTVPresentation",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "product-name": "IPTVSync",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "product-name": "IPTVTopShelf",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "vlckit",
+          "product-name": "VLCKit",
+          "build-phase": { "build-phase": "frameworks" },
+        },
+      ],
+      "build-settings": {
+        "ASSETCATALOG_COMPILER_APPICON_NAME": "App Icon & Top Shelf Image",
+        "ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME": "LaunchImage",
+        "CODE_SIGN_ENTITLEMENTS[config=Debug]": "Apple/tvOS/IPTVPlayer-tvOS-Debug.entitlements",
+        "CODE_SIGN_ENTITLEMENTS[config=Release]": "Apple/tvOS/IPTVPlayer-tvOS.entitlements",
+        "CURRENT_PROJECT_VERSION": "37",
+        "GENERATE_INFOPLIST_FILE": "YES",
+        "INFOPLIST_FILE": "Apple/tvOS/Info.plist",
+        "INFOPLIST_KEY_CFBundleLocalizations": "de en",
+        "INFOPLIST_KEY_LSApplicationCategoryType": "public.app-category.video",
+        "LD_RUNPATH_SEARCH_PATHS": [
+          "$(inherited)",
+          "@executable_path/Frameworks",
+        ],
+        "MARKETING_VERSION": "2.0",
+        "PRODUCT_BUNDLE_IDENTIFIER": "de.lokalwerk.iptv.ios",
+        "SDKROOT": "appletvos",
+        "TARGETED_DEVICE_FAMILY": "3",
+      },
+    }, {
+      "name": "IPTVPlayer-TopShelf",
+      "id": "C0FE8E8EAA06EAF9CC1D3C6E",
+      "product": "Products/IPTVPlayer-TopShelf.appex",
+      "product-type": "app-extension",
+      "legacy-provisioning-style": "automatic",
+      "legacy-team-id": "7R99VXMWEU",
+      "build-phases": [
+        "compile-sources",
+        "resources",
+        "frameworks",
+      ],
+      "package-product-members": [
+        {
+          "product-name": "IPTVTopShelf",
+          "build-phase": { "build-phase": "frameworks" },
+        },
+      ],
+      "build-settings": {
+        "CODE_SIGN_ENTITLEMENTS": "Apple/TopShelf/IPTVPlayer-TopShelf.entitlements",
+        "CURRENT_PROJECT_VERSION": "37",
+        "GENERATE_INFOPLIST_FILE": "YES",
+        "INFOPLIST_FILE": "Apple/TopShelf/Info.plist",
+        "INFOPLIST_KEY_CFBundleLocalizations": "de en",
+        "LD_RUNPATH_SEARCH_PATHS": [
+          "$(inherited)",
+          "@executable_path/Frameworks",
+          "@executable_path/../../Frameworks",
+        ],
+        "MARKETING_VERSION": "2.0",
+        "PRODUCT_BUNDLE_IDENTIFIER": "de.lokalwerk.iptv.ios.topshelf",
+        "SDKROOT": "appletvos",
+        "TARGETED_DEVICE_FAMILY": "3",
+      },
+    }, {
+      "name": "IPTVPlayer-tvOSUITests",
+      "id": "5A159CEE0A317D9343A1D43D",
+      "product": "Products/IPTVPlayer-tvOSUITests.xctest",
+      "product-type": "bundle.ui-testing",
+      "legacy-provisioning-style": "automatic",
+      "legacy-team-id": "7R99VXMWEU",
+      "test-host-target": "IPTVPlayer-tvOS",
+      "dependencies": [
+        "IPTVPlayer-tvOS",
+      ],
+      "build-phases": [
+        "compile-sources",
+      ],
+      "build-settings": {
+        "BUNDLE_LOADER": "$(TEST_HOST)",
+        "GENERATE_INFOPLIST_FILE": "YES",
+        "LD_RUNPATH_SEARCH_PATHS": [
+          "$(inherited)",
+          "@executable_path/Frameworks",
+          "@loader_path/Frameworks",
+        ],
+        "PRODUCT_BUNDLE_IDENTIFIER": "de.lokalwerk.iptv.tvosuitests",
+        "SDKROOT": "appletvos",
+        "TARGETED_DEVICE_FAMILY": "3",
+        "TEST_TARGET_NAME": "IPTVPlayer-tvOS",
+      },
+    }, {
+      "name": "IPTVCore-HostedTests",
+      "id": "B6D702A785D77E5966F98E9B",
+      "product": "Products/IPTVCore-HostedTests.xctest",
+      "product-type": "bundle.unit-test",
+      "legacy-provisioning-style": "automatic",
+      "legacy-team-id": "7R99VXMWEU",
+      "dependencies": [
+        "IPTVPlayer-iOS",
+      ],
+      "build-phases": [
+        "compile-sources",
+        "frameworks",
+      ],
+      "package-product-members": [
+        {
+          "package": "vlckit",
+          "product-name": "VLCKit",
+          "build-phase": { "build-phase": "frameworks" },
+        },
+      ],
+      "build-settings": {
+        "BUNDLE_LOADER": "$(TEST_HOST)",
+        "GENERATE_INFOPLIST_FILE": "YES",
+        "LD_RUNPATH_SEARCH_PATHS": [
+          "$(inherited)",
+          "@executable_path/Frameworks",
+          "@loader_path/Frameworks",
+        ],
+        "PRODUCT_BUNDLE_IDENTIFIER": "de.lokalwerk.iptv.hostedtests",
+        "SDKROOT": "iphoneos",
+        "TARGETED_DEVICE_FAMILY": "1,2",
+        "TEST_HOST": "$(BUILT_PRODUCTS_DIR)/IPTVPlayer-iOS.app/IPTVPlayer-iOS",
+      },
+    },
+  ],
+  "build-settings": {
+    "ALWAYS_SEARCH_USER_PATHS": "NO",
+    "CLANG_ANALYZER_NONNULL": "YES",
+    "CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION": "YES_AGGRESSIVE",
+    "CLANG_CXX_LANGUAGE_STANDARD": "gnu++14",
+    "CLANG_CXX_LIBRARY": "libc++",
+    "CLANG_ENABLE_MODULES": "YES",
+    "CLANG_ENABLE_OBJC_ARC": "YES",
+    "CLANG_ENABLE_OBJC_WEAK": "YES",
+    "CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING": "YES",
+    "CLANG_WARN_BOOL_CONVERSION": "YES",
+    "CLANG_WARN_COMMA": "YES",
+    "CLANG_WARN_CONSTANT_CONVERSION": "YES",
+    "CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS": "YES",
+    "CLANG_WARN_DIRECT_OBJC_ISA_USAGE": "YES_ERROR",
+    "CLANG_WARN_DOCUMENTATION_COMMENTS": "YES",
+    "CLANG_WARN_EMPTY_BODY": "YES",
+    "CLANG_WARN_ENUM_CONVERSION": "YES",
+    "CLANG_WARN_INFINITE_RECURSION": "YES",
+    "CLANG_WARN_INT_CONVERSION": "YES",
+    "CLANG_WARN_NON_LITERAL_NULL_CONVERSION": "YES",
+    "CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF": "YES",
+    "CLANG_WARN_OBJC_LITERAL_CONVERSION": "YES",
+    "CLANG_WARN_OBJC_ROOT_CLASS": "YES_ERROR",
+    "CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER": "YES",
+    "CLANG_WARN_RANGE_LOOP_ANALYSIS": "YES",
+    "CLANG_WARN_STRICT_PROTOTYPES": "YES",
+    "CLANG_WARN_SUSPICIOUS_MOVE": "YES",
+    "CLANG_WARN_UNGUARDED_AVAILABILITY": "YES_AGGRESSIVE",
+    "CLANG_WARN_UNREACHABLE_CODE": "YES",
+    "CLANG_WARN__DUPLICATE_METHOD_MATCH": "YES",
+    "CODE_SIGN_STYLE": "Automatic",
+    "COPY_PHASE_STRIP": "NO",
+    "CURRENT_PROJECT_VERSION": "1",
+    "DEBUG_INFORMATION_FORMAT[config=Debug]": "dwarf",
+    "DEBUG_INFORMATION_FORMAT[config=Release]": "dwarf-with-dsym",
+    "DEVELOPMENT_TEAM": "7R99VXMWEU",
+    "ENABLE_ENHANCED_SECURITY": "YES",
+    "ENABLE_NS_ASSERTIONS[config=Release]": "NO",
+    "ENABLE_POINTER_AUTHENTICATION": "NO",
+    "ENABLE_STRICT_OBJC_MSGSEND": "YES",
+    "ENABLE_TESTABILITY[config=Debug]": "YES",
+    "GCC_C_LANGUAGE_STANDARD": "gnu11",
+    "GCC_DYNAMIC_NO_PIC[config=Debug]": "NO",
+    "GCC_NO_COMMON_BLOCKS": "YES",
+    "GCC_OPTIMIZATION_LEVEL[config=Debug]": "0",
+    "GCC_PREPROCESSOR_DEFINITIONS[config=Debug]": [
+      "$(inherited)",
+      "DEBUG=1",
+    ],
+    "GCC_WARN_64_TO_32_BIT_CONVERSION": "YES",
+    "GCC_WARN_ABOUT_RETURN_TYPE": "YES_ERROR",
+    "GCC_WARN_UNDECLARED_SELECTOR": "YES",
+    "GCC_WARN_UNINITIALIZED_AUTOS": "YES_AGGRESSIVE",
+    "GCC_WARN_UNUSED_FUNCTION": "YES",
+    "GCC_WARN_UNUSED_VARIABLE": "YES",
+    "IPHONEOS_DEPLOYMENT_TARGET": "26.0",
+    "MARKETING_VERSION": "1.0",
+    "MTL_ENABLE_DEBUG_INFO[config=Debug]": "INCLUDE_SOURCE",
+    "MTL_ENABLE_DEBUG_INFO[config=Release]": "NO",
+    "MTL_FAST_MATH": "YES",
+    "ONLY_ACTIVE_ARCH[config=Debug]": "YES",
+    "PRODUCT_NAME": "$(TARGET_NAME)",
+    "SWIFT_ACTIVE_COMPILATION_CONDITIONS[config=Debug]": "DEBUG",
+    "SWIFT_COMPILATION_MODE[config=Release]": "wholemodule",
+    "SWIFT_OPTIMIZATION_LEVEL[config=Debug]": "-Onone",
+    "SWIFT_OPTIMIZATION_LEVEL[config=Release]": "-O",
+    "SWIFT_STRICT_CONCURRENCY": "complete",
+    "SWIFT_VERSION": "6.0",
+    "TVOS_DEPLOYMENT_TARGET": "26.0",
+  },
+  "last-upgrade": "16.0",
+}

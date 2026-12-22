@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Scheme
+   LastUpgradeVersion = "1600"
+   version = "1.7">
+   <BuildAction
+      parallelizeBuildables = "YES"
+      buildImplicitDependencies = "YES"
+      runPostActionsOnFailure = "NO">
+      <BuildActionEntries>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "NO"
+            buildForProfiling = "NO"
+            buildForArchiving = "NO"
+            buildForAnalyzing = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "2E6C3DEA48502FBB7563A7FE"
+               BuildableName = "IPTVCore-Tests.xctest"
+               BlueprintName = "IPTVCore-Tests"
+               ReferencedContainer = "container:IPTVCorePackageTests.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+      </BuildActionEntries>
+   </BuildAction>
+   <TestAction
+      buildConfiguration = "Debug"
+      selectedDebuggerIdentifier = "Xcode.DebuggerFoundation.Debugger.LLDB"
+      selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
+      shouldUseLaunchSchemeArgsEnv = "YES"
+      onlyGenerateCoverageForSpecifiedTargets = "NO">
+      <MacroExpansion>
+         <BuildableReference
+            BuildableIdentifier = "primary"
+            BlueprintIdentifier = "2E6C3DEA48502FBB7563A7FE"
+            BuildableName = "IPTVCore-Tests.xctest"
+            BlueprintName = "IPTVCore-Tests"
+            ReferencedContainer = "container:IPTVCorePackageTests.xcodeproj">
+         </BuildableReference>
+      </MacroExpansion>
+      <Testables>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "IPTVModelsTests"
+               BuildableName = "IPTVModelsTests"
+               BlueprintName = "IPTVModelsTests"
+               ReferencedContainer = "container:../IPTVCore">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "IPTVParsingTests"
+               BuildableName = "IPTVParsingTests"
+               BlueprintName = "IPTVParsingTests"
+               ReferencedContainer = "container:../IPTVCore">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "IPTVProvidersTests"
+               BuildableName = "IPTVProvidersTests"
+               BlueprintName = "IPTVProvidersTests"
+               ReferencedContainer = "container:../IPTVCore">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "IPTVPlaybackTests"
+               BuildableName = "IPTVPlaybackTests"
+               BlueprintName = "IPTVPlaybackTests"
+               ReferencedContainer = "container:../IPTVCore">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "IPTVPlayerSessionTests"
+               BuildableName = "IPTVPlayerSessionTests"
+               BlueprintName = "IPTVPlayerSessionTests"
+               ReferencedContainer = "container:../IPTVCore">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "IPTVSyncTests"
+               BuildableName = "IPTVSyncTests"
+               BlueprintName = "IPTVSyncTests"
+               ReferencedContainer = "container:../IPTVCore">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "IPTVDownloadsTests"
+               BuildableName = "IPTVDownloadsTests"
+               BlueprintName = "IPTVDownloadsTests"
+               ReferencedContainer = "container:../IPTVCore">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "IPTVEPGTests"
+               BuildableName = "IPTVEPGTests"
+               BlueprintName = "IPTVEPGTests"
+               ReferencedContainer = "container:../IPTVCore">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "IPTVMetadataTests"
+               BuildableName = "IPTVMetadataTests"
+               BlueprintName = "IPTVMetadataTests"
+               ReferencedContainer = "container:../IPTVCore">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "IPTVDesignSystemTests"
+               BuildableName = "IPTVDesignSystemTests"
+               BlueprintName = "IPTVDesignSystemTests"
+               ReferencedContainer = "container:../IPTVCore">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "IPTVPresentationTests"
+               BuildableName = "IPTVPresentationTests"
+               BlueprintName = "IPTVPresentationTests"
+               ReferencedContainer = "container:../IPTVCore">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "IPTVPairingTests"
+               BuildableName = "IPTVPairingTests"
+               BlueprintName = "IPTVPairingTests"
+               ReferencedContainer = "container:../IPTVCore">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "IPTVKeyVendingTests"
+               BuildableName = "IPTVKeyVendingTests"
+               BlueprintName = "IPTVKeyVendingTests"
+               ReferencedContainer = "container:../IPTVCore">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "IPTVTopShelfTests"
+               BuildableName = "IPTVTopShelfTests"
+               BlueprintName = "IPTVTopShelfTests"
+               ReferencedContainer = "container:../IPTVCore">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "IPTVPresenceTests"
+               BuildableName = "IPTVPresenceTests"
+               BlueprintName = "IPTVPresenceTests"
+               ReferencedContainer = "container:../IPTVCore">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "IPTVPresenceCloudTests"
+               BuildableName = "IPTVPresenceCloudTests"
+               BlueprintName = "IPTVPresenceCloudTests"
+               ReferencedContainer = "container:../IPTVCore">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "IPTVPresenceLocalTests"
+               BuildableName = "IPTVPresenceLocalTests"
+               BlueprintName = "IPTVPresenceLocalTests"
+               ReferencedContainer = "container:../IPTVCore">
+            </BuildableReference>
+         </TestableReference>
+      </Testables>
+      <CommandLineArguments>
+      </CommandLineArguments>
+   </TestAction>
+   <LaunchAction
+      buildConfiguration = "Debug"
+      selectedDebuggerIdentifier = "Xcode.DebuggerFoundation.Debugger.LLDB"
+      selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
+      launchStyle = "0"
+      useCustomWorkingDirectory = "NO"
+      ignoresPersistentStateOnLaunch = "NO"
+      debugDocumentVersioning = "YES"
+      debugServiceExtension = "internal"
+      allowLocationSimulation = "YES">
+      <MacroExpansion>
+         <BuildableReference
+            BuildableIdentifier = "primary"
+            BlueprintIdentifier = "2E6C3DEA48502FBB7563A7FE"
+            BuildableName = "IPTVCore-Tests.xctest"
+            BlueprintName = "IPTVCore-Tests"
+            ReferencedContainer = "container:IPTVCorePackageTests.xcodeproj">
+         </BuildableReference>
+      </MacroExpansion>
+   </LaunchAction>
+   <ProfileAction
+      buildConfiguration = "Release"
+      shouldUseLaunchSchemeArgsEnv = "YES"
+      savedToolIdentifier = ""
+      useCustomWorkingDirectory = "NO"
+      debugDocumentVersioning = "YES">
+      <MacroExpansion>
+         <BuildableReference
+            BuildableIdentifier = "primary"
+            BlueprintIdentifier = "2E6C3DEA48502FBB7563A7FE"
+            BuildableName = "IPTVCore-Tests.xctest"
+            BlueprintName = "IPTVCore-Tests"
+            ReferencedContainer = "container:IPTVCorePackageTests.xcodeproj">
+         </BuildableReference>
+      </MacroExpansion>
+   </ProfileAction>
+   <AnalyzeAction
+      buildConfiguration = "Debug">
+   </AnalyzeAction>
+   <ArchiveAction
+      buildConfiguration = "Release"
+      revealArchiveInOrganizer = "YES">
+   </ArchiveAction>
+</Scheme>

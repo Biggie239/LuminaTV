@@ -1,0 +1,16 @@
+{
+  "info": {
+    "name": "The Long Horizon",
+    "plot": "Ein Ozeanograf entdeckt ein Signal, das alles verändert.",
+    "movie_image": "https://example.com/long-horizon.png",
+    "cover_big": "https://example.com/long-horizon-big.png",
+    "genre": "Sci-Fi, Drama",
+    "rating": 7.8,
+    "releasedate": "2019-05-01",
+    "duration_secs": "6420",
+    "tmdb_id": 123456
+  },
+  "movie_data": {
+    "container_extension": "mkv"
+  }
+}

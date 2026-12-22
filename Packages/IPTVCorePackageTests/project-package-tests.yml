@@ -1,0 +1,71 @@
+# B-930 D1: Eigener Einstieg NUR für die Paket-Tests, ohne App-Ziele, ohne Pods und — ab dem
+# Umstieg auf VLCKit 4 per SwiftPM — ohne das 910-MB-Binärziel des VLC-Pakets. Das App-Projekt
+# (`project.yml`) löst beim Öffnen des Schemas `IPTVCore` alle seine Pakete auf; dieses hier kennt
+# nur das lokale Paket `IPTVCore` (`../IPTVCore`).
+#
+# Erzeugen (diese Spezifikation; `project.yml` erzeugt das App-Projekt und ist unabhängig davon):
+#   xcodegen generate --spec Packages/IPTVCorePackageTests/project-package-tests.yml \
+#     && rm -f Packages/IPTVCorePackageTests/IPTVCorePackageTests.xcodeproj/project.xcproj \
+#     && xcodebuild -project Packages/IPTVCorePackageTests/IPTVCorePackageTests.xcodeproj -convert-project xcproj
+# Das erzeugte `IPTVCorePackageTests.xcodeproj` ist eingecheckt. Es liegt bewusst NICHT im Wurzelordner:
+# Die Liste der Testziele unten
+# muss zu `Packages/IPTVCore/Package.swift` passen; ein Prüfskript im Testlauf gleicht
+# das mit dem eingecheckten Schema ab.
+name: IPTVCorePackageTests
+options:
+  bundleIdPrefix: de.lokalwerk
+  developmentLanguage: en
+  deploymentTarget:
+    iOS: "26.0"
+  xcodeVersion: "16.0"
+  createIntermediateGroups: true
+
+packages:
+  IPTVCore:
+    path: ../IPTVCore
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    DEVELOPMENT_TEAM: 7R99VXMWEU
+    CODE_SIGN_STYLE: Automatic
+
+targets:
+  # Leeres Anker-Ziel des `IPTVCore`-Schemas — ohne App-Host (B-705).
+  IPTVCore-Tests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: []
+    dependencies:
+      - package: IPTVCore
+        product: IPTVModels
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: de.lokalwerk.iptv.tests
+        GENERATE_INFOPLIST_FILE: YES
+
+schemes:
+  IPTVCore:
+    build:
+      targets:
+        IPTVCore-Tests: [test]
+    test:
+      targets:
+        - package: IPTVCore/IPTVModelsTests
+        - package: IPTVCore/IPTVParsingTests
+        - package: IPTVCore/IPTVProvidersTests
+        - package: IPTVCore/IPTVPlaybackTests
+        - package: IPTVCore/IPTVPlayerSessionTests
+        - package: IPTVCore/IPTVSyncTests
+        - package: IPTVCore/IPTVDownloadsTests
+        - package: IPTVCore/IPTVEPGTests
+        - package: IPTVCore/IPTVMetadataTests
+        - package: IPTVCore/IPTVDesignSystemTests
+        - package: IPTVCore/IPTVPresentationTests
+        - package: IPTVCore/IPTVPairingTests
+        - package: IPTVCore/IPTVKeyVendingTests
+        - package: IPTVCore/IPTVTopShelfTests
+        - package: IPTVCore/IPTVPresenceTests
+        - package: IPTVCore/IPTVPresenceCloudTests
+        - package: IPTVCore/IPTVPresenceLocalTests
